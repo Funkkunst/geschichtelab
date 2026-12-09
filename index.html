@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GeschichteLab – Geschichte verstehen, nicht nur Jahreszahlen</title>
+<meta name="description" content="GeschichteLab: der Geschichte-Stoff der Klasse 9 (G9) – Französische Revolution, Napoleon, 1848, Industrialisierung, Imperialismus, Erster Weltkrieg, Weimarer Republik und Nationalsozialismus. Mit 9 Lernvideos, historischen Originalbildern, Zeitstrahl, Quellenlabor, Karten, 54 Quizfragen und Klassenarbeitssimulation. Kostenlos, ohne Anmeldung.">
+<link rel="canonical" href="https://geschichtelab.funkkunst.de/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GeschichteLab">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://geschichtelab.funkkunst.de/">
+<meta property="og:title" content="GeschichteLab – Geschichte verstehen, nicht nur Jahreszahlen">
+<meta property="og:description" content="Geschichte Klasse 9 (G9): Revolution, Kaiserreich, Weltkrieg und Weimar – mit 9 Lernvideos, historischen Bildern, Zeitstrahl, Quellenlabor und Training. Kostenlos, ohne Anmeldung.">
+<meta property="og:image" content="https://geschichtelab.funkkunst.de/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GeschichteLab – Geschichte Klasse 9 verstehen">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4efe4">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23451016'/%3E%3Cpath d='M30 24h40M35 30h30M38 36v34M50 36v34M62 36v34M34 72h32M27 80h46' fill='none' stroke='%23e7c65a' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-lab="geschichte">
+<div class="bg-aurora" aria-hidden="true">
+  <span class="blob b1"></span>
+  <span class="blob b2"></span>
+  <span class="paper-grid"></span>
+</div>
+
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="brand" href="#/" aria-label="GeschichteLab – Startseite">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 100 100" focusable="false" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round">
+          <path d="M30 24h40M35 30h30M38 36v34M50 36v34M62 36v34M34 72h32M27 80h46"/>
+        </svg>
+      </span>
+      <span class="brand-text">GeschichteLab<em>Klasse 9 · G9</em></span>
+    </a>
+
+    <nav class="nav" id="mainNav" aria-label="Hauptnavigation">
+      <a href="#/" data-nav="/">Start</a>
+      <a href="#/themen" data-nav="/themen">Themen</a>
+      <a href="#/videos" data-nav="/videos">Videos</a>
+      <a href="#/zeitstrahl" data-nav="/zeitstrahl">Zeitstrahl</a>
+      <a href="#/quellen" data-nav="/quellen">Quellen</a>
+      <a href="#/karte" data-nav="/karte">Karte</a>
+      <a href="#/training" data-nav="/training">Training</a>
+      <a href="#/fortschritt" data-nav="/fortschritt">Fortschritt</a>
+    </nav>
+
+    <div class="header-actions">
+      <button id="soundToggle" class="sound-btn" type="button" aria-pressed="true" title="Sound an- oder ausschalten">
+        <span class="sound-icon" aria-hidden="true"></span>
+        <span class="sound-label">SFX</span>
+      </button>
+      <a class="stat-pill" href="#/fortschritt" title="Deine Serie in Tagen">
+        <span class="stat-dot"></span><b id="hdrStreak">0</b><span>Serie</span>
+      </a>
+      <a class="xp-pill" href="#/fortschritt" title="Deine Erfahrungspunkte">
+        <span>XP</span><b id="hdrXp">0</b>
+      </a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mainNav">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="app" tabindex="-1"></main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark small" aria-hidden="true">
+        <svg viewBox="0 0 100 100" focusable="false" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round">
+          <path d="M30 24h40M35 30h30M38 36v34M50 36v34M62 36v34M34 72h32M27 80h46"/>
+        </svg>
+      </span>
+      <div>
+        <b>GeschichteLab</b>
+        <p>Der Geschichte-Stoff der Klasse 9 (G9): verstehen, befragen, üben. Läuft komplett in deinem Browser.</p>
+      </div>
+    </div>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="#/themen">Themen</a>
+      <a href="#/videos">Lernvideos</a>
+      <a href="#/zeitstrahl">Zeitstrahl</a>
+      <a href="#/quellen">Quellenlabor</a>
+      <a href="#/karte">Kartenwerkstatt</a>
+      <a href="#/begriffe">Begriffe</a>
+      <a href="#/training">Training</a>
+      <a href="#/fortschritt">Fortschritt</a>
+    </nav>
+  </div>
+  <!-- seiten:start -->
+  <nav class="container seo-links" aria-label="Alle Themen" style="display:flex;flex-wrap:wrap;gap:6px 16px;padding-top:16px;font-size:12px;opacity:.75">
+    <a href="#/thema/franzoesische-revolution">Französische Revolution</a>
+    <a href="#/thema/napoleon">Napoleon</a>
+    <a href="#/thema/restauration-vormaerz">Restauration &amp; Vormärz</a>
+    <a href="#/thema/revolution-1848">Revolution 1848/49</a>
+    <a href="#/thema/industrialisierung">Industrialisierung</a>
+    <a href="#/thema/imperialismus">Imperialismus</a>
+    <a href="#/thema/erster-weltkrieg">Erster Weltkrieg</a>
+    <a href="#/thema/weimarer-republik">Weimarer Republik</a>
+    <a href="#/thema/nationalsozialismus">Nationalsozialismus</a>
+    <a href="#/videos">Lernvideos</a>
+    <a href="#/quellen">Quellen</a>
+  </nav>
+  <!-- seiten:end -->
+  <div class="container footer-note">
+    <span>GeschichteLab · Keine Anmeldung · Keine Tracker · 0 €</span>
+    <span>Klasse 9 · G9 · 2026</span>
+  </div>
+</footer>
+
+<div id="toasts" class="toasts" aria-live="polite" aria-atomic="false"></div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<noscript>
+  <div style="position:fixed;inset:0;background:#451016;color:#fff;display:grid;place-items:center;padding:24px;text-align:center;z-index:9999">
+    <p>GeschichteLab braucht JavaScript, damit Erklärungen, Zeitstrahl und Übungen funktionieren. Bitte aktiviere JavaScript in deinem Browser.</p>
+  </div>
+</noscript>
+
+<script src="assets/js/sfx.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/videos.js"></script>
+<script src="assets/js/labs.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
